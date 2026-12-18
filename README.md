@@ -1,0 +1,1 @@
+# StickerWidgetAppV2
